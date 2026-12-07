@@ -1,9 +1,9 @@
 {
   "upstream": "https://github.com/WatWowMap/wwm-uicons.git",
-  "commit": "379c31ed0294041509e15e08948ff67f695309a3",
-  "synced_at": "2026-11-27T13:50:59Z",
+  "commit": "262cff1110cbc4151e049f09134c8fafd46dfa09",
+  "synced_at": "2026-12-07T23:29:04Z",
   "build_hash": "c1dba7d06f72dd9d",
   "config_hash": "5bcde110f7e1e5cd",
   "generator_hash": "2da876f95147ecca",
-  "icons": 15763
+  "icons": 15764
 }
